@@ -1,0 +1,63 @@
+[
+  {
+    "id": "royal-rescue",
+    "title": "Royal Rescue",
+    "repo": "Royal_Rescue_Unity",
+    "category": "Game AI",
+    "gradient": "linear-gradient(125deg,#5b2a86,#a24ccf 60%,#f08bd0)",
+    "description": "A 3D princess rescue game in Unity, with interactive NPCs driven by AI logic, pathfinding and state management.",
+    "tags": ["Unity", "C#", "Pathfinding"]
+  },
+  {
+    "id": "securesign",
+    "title": "SecureSign",
+    "repo": "SecureSign",
+    "category": "Deep Learning",
+    "gradient": "linear-gradient(125deg,#1f2a5c,#3b4fb8 60%,#7d9bf0)",
+    "description": "Signature forgery detection using Siamese neural networks and contrastive loss for accurate image verification.",
+    "tags": ["Python", "Siamese NN", "Contrastive loss"]
+  },
+  {
+    "id": "integrated-se",
+    "title": "Integrated SE",
+    "repo": "Integrated-Software-Engineering",
+    "category": "Mobile",
+    "gradient": "linear-gradient(125deg,#0b4f6c,#0f87b5 60%,#5fd0f0)",
+    "description": "A cross-platform client app in Flutter and Dart, built with Agile weekly sprints managed in Trello.",
+    "tags": ["Flutter", "Dart", "Agile"]
+  },
+  {
+    "id": "final-project-pl",
+    "title": "Final Project PL",
+    "repo": "Finall_Project_PL",
+    "category": "Languages",
+    "gradient": "linear-gradient(125deg,#3a2f6b,#6a54b8 60%,#b79cf2)",
+    "description": "A comprehensive project on programming language concepts, paradigms and their architectural implementation.",
+    "tags": ["Python", "Jupyter", "PL theory"]
+  },
+  {
+    "id": "ai-game",
+    "title": "AI Game Project",
+    "repo": "AI_Game_Project",
+    "category": "Game AI",
+    "gradient": "linear-gradient(125deg,#5a1f4a,#b0367f 60%,#f27cae)",
+    "description": "A 2D tactical combat simulation with fully autonomous NPCs: finite state machines, A* pathfinding and dynamic safety maps.",
+    "tags": ["C", "FSM", "A*"]
+  },
+  {
+    "id": "crowd-anomaly",
+    "title": "Crowd Anomaly",
+    "category": "Machine Learning",
+    "gradient": "linear-gradient(125deg,#14463f,#1f8a78 60%,#6fd8bf)",
+    "description": "Multi-modal fusion that detects abnormal behavior in surveillance video by merging CLIP semantics with YOLOv8 motion.",
+    "tags": ["Python", "CLIP", "YOLOv8", "MLP"]
+  },
+  {
+    "id": "object-detection",
+    "title": "Object Detection",
+    "category": "Computer Vision",
+    "gradient": "linear-gradient(125deg,#4a3410,#b07a1c 60%,#f2c66b)",
+    "description": "A custom YOLOv8m model for real-time human and animal detection on edge devices, with Florence-2 auto-annotation.",
+    "tags": ["YOLOv8m", "Florence-2", "Edge"]
+  }
+]

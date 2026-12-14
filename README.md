@@ -1,49 +1,75 @@
-# Hi there, I'm Raz Natanzon 👋
+<p align="center"><img src="assets/hero.png" width="100%" alt="Hi, I'm Raz Natanzon"></p>
 
-### Software Engineer | AI Program Manager | Tech Educator
+<p align="center">
+I'm passionate about the intersection of <b>artificial intelligence</b>, <b>game development</b> and <b>software architecture</b>.<br>
+I turn complex technical concepts into robust, user-centric products and educational initiatives.
+</p>
 
-Welcome to my GitHub profile! I am passionate about the intersection of Artificial Intelligence, game development, and software architecture. I specialize in translating complex technical concepts into robust, user-centric products and educational initiatives.
+<br>
 
-## 👩‍💻 About Me
+<img src="assets/sec-about.png" width="100%" alt="About me">
 
-* 🎓 **Education:** B.Sc. in Software Engineering, specializing in AI & Machine Learning.
-* 🚀 **Current Focus:** Leading technical programs, exploring computer vision, and building tactical AI simulations.
-* 🧠 **Interests:** Deep Learning, Game AI (FSM, A*), Data Structures, and bridging the gap between R&D and product management.
-* ⚡ **Fun Fact:** When I'm not coding or designing complex systems, you can probably find me planning my next trip to Iceland, eating sushi, or enjoying the company of my cats! 🐈🍣
+- **Education:** B.Sc. in Software Engineering, specializing in AI and Machine Learning.
+- **Current focus:** Leading technical programs, exploring computer vision and building tactical AI simulations.
+- **Interests:** Deep learning, game AI (FSM, A*), data structures, and bridging the gap between R&D and product management.
+- **Fun fact:** When I'm not coding or designing complex systems, I'm probably planning my next trip to Iceland, eating sushi, or hanging out with my cats.
 
-## 🛠️ Tech Stack & Tools
+<br>
 
-**Languages & Core Tech:**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-8A2BE2?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-0000FF?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<img src="assets/sec-stack.png" width="100%" alt="Tech stack">
 
-**Game Development & AI:**
-![Unity](https://img.shields.io/badge/Unity-FF1493?style=for-the-badge&logo=unity&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-228B22?style=for-the-badge&logo=opencv&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-8A2BE2?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <br>
+  <img src="https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+</p>
 
-## 📌 Featured Projects
+<br>
 
-* **[Royal Rescue](https://github.com/raz34900/Royal_Rescue_Unity):** A 3D princess rescue game developed in Unity, featuring interactive NPCs governed by advanced AI logic, pathfinding algorithms, and state management.
-* **[SecureSign](https://github.com/raz34900/SecureSign):** A deep learning architecture designed for digital signature forgery detection. The system utilizes Siamese Neural Networks and contrastive loss for high-accuracy image verification and preprocessing.
-* **[Integrated Software Engineering](https://github.com/raz34900/Integrated-Software-Engineering):** A cross-platform client application developed using Flutter and Dart. The project was managed using Agile methodology, executing weekly sprints via Trello to demonstrate modern mobile UI/UX and robust software engineering principles.
-* **[Final Project PL](https://github.com/raz34900/Finall_Project_PL):** A comprehensive project focusing on Programming Languages (PL) concepts, paradigms, and architectural implementation.
-* **[AI Game Project](https://github.com/raz34900/AI_Game_Project):** A 2D tactical combat simulation built in VS, featuring fully autonomous NPCs driven by Finite State Machines (FSM), A* Pathfinding, and dynamic safety mapping.
-  
-* **Crowd Anomaly Detection (ML): Python | CLIP | YOLOv8 | MLP** - A multi-modal fusion system detecting abnormal behavior in surveillance videos by merging CLIP's semantic features with YOLOv8's physical dynamics.
-* **Object Detection (Computer Vision): Python | YOLOv8m | Florence-2** - A custom dataset and YOLOv8m model for real-time human and animal detection on edge devices, built using Florence-2 automated annotations.
+<img src="assets/sec-projects.png" width="100%" alt="Featured projects">
 
-**Awards:**
+<p align="center">
+  <a href="https://github.com/raz34900/Royal_Rescue_Unity"><img src="assets/card-royal-rescue.png" width="49%" alt="Royal Rescue"></a>
+  <a href="https://github.com/raz34900/SecureSign"><img src="assets/card-securesign.png" width="49%" alt="SecureSign"></a>
+</p>
 
-* **3rd Place in Albert Einstein Hackathon (2025): Platform analyzing classroom social dynamics.**
-* **2nd Place in Afeka Hackathon (2024): AI-based system for simulating timed exams.**
+<p align="center">
+  <a href="https://github.com/raz34900/Integrated-Software-Engineering"><img src="assets/card-integrated-se.png" width="49%" alt="Integrated SE"></a>
+  <a href="https://github.com/raz34900/Finall_Project_PL"><img src="assets/card-final-project-pl.png" width="49%" alt="Final Project PL"></a>
+</p>
 
-## 📫 Let's Connect
+<p align="center">
+  <a href="https://github.com/raz34900/AI_Game_Project"><img src="assets/card-ai-game.png" width="49%" alt="AI Game Project"></a>
+  <img src="assets/card-crowd-anomaly.png" width="49%" alt="Crowd Anomaly">
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0000FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raz-natanzon)
-[![Email](https://img.shields.io/badge/Email-FF1493?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Raz34900@gmail.com)
+<p align="center">
+  <img src="assets/card-object-detection.png" width="49%" alt="Object Detection">
+  <img src="assets/card-soon.png" width="49%" alt="Next project">
+</p>
+
+<br>
+
+<img src="assets/sec-awards.png" width="100%" alt="Awards">
+
+<p align="center">
+  <img src="assets/award-einstein.png" width="49%" alt="3rd place, Albert Einstein Hackathon 2025">
+  <img src="assets/award-afeka.png" width="49%" alt="2nd place, Afeka Hackathon 2024">
+</p>
+
+<br>
+
+<img src="assets/sec-connect.png" width="100%" alt="Let's connect">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/raz-natanzon"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:Raz34900@gmail.com"><img src="https://img.shields.io/badge/Email-6F4BB8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
